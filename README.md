@@ -20,6 +20,8 @@ You are entirely free to use this module for non-commercial purposes as long as 
 ## Installation
 The Instalation link of the latest version of the module is: `https://raw.githubusercontent.com/erkabrew/erkabrew-tome-of-legends/refs/heads/main/module.json`
 
+<img width="1920" height="1080" alt="INTRODUCTION_ENG_02" src="https://github.com/user-attachments/assets/e6f948ab-1a0a-4589-805b-ddd46221f46d" />
+
 ## Mechanics Considerations
 
 For the adaptation of Champions to DND, I have followed a series of self established rules that will be constantly present in each of them.
@@ -37,3 +39,5 @@ This advertisement is for you, Dungeon Master! It is important to mention that, 
 Likewise, to ensure everyone’s enjoyment, keep in mind not to use the 100% of a Champion's capacity depending on how the encounter is unfolding. Start by omitting a multiattack, or perhaps by not using their Ultimate right away, so the combat feels like it scales over time rather than being unfair from second one.
 
 Even so, as they say, every table is a world of its own, so obviously do whatever you find most convenient to ensure your table’s enjoyment!
+
+<img width="1920" height="1080" alt="INTRODUCTION_ENG_01" src="https://github.com/user-attachments/assets/cfb32b29-a06a-46d2-b32a-83632b5cb410" />
