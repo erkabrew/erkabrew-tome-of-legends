@@ -20,7 +20,8 @@ You are entirely free to use this module for non-commercial purposes as long as 
 ## Installation
 The Instalation link of the latest version of the module is: `https://raw.githubusercontent.com/erkabrew/erkabrew-tome-of-legends/refs/heads/main/module.json`
 
-<a href="https://erkabrew.itch.io/erkabrew-tome-of-legends"><img width="1920" height="1080" alt="INTRODUCTION_ENG_02" src="https://github.com/user-attachments/assets/e6f948ab-1a0a-4589-805b-ddd46221f46d" /></a>
+<img width="1920" height="1080" alt="INTRODUCTION_ENG_02" src="https://github.com/user-attachments/assets/e6f948ab-1a0a-4589-805b-ddd46221f46d" />
+https://erkabrew.itch.io/erkabrew-tome-of-legends
 
 ## Mechanics Considerations
 
