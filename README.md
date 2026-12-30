@@ -21,7 +21,6 @@ You are entirely free to use this module for non-commercial purposes as long as 
 The Instalation link of the latest version of the module is: `https://raw.githubusercontent.com/erkabrew/erkabrew-tome-of-legends/refs/heads/main/module.json`
 
 <img width="1920" height="1080" alt="INTRODUCTION_ENG_02" src="https://github.com/user-attachments/assets/e6f948ab-1a0a-4589-805b-ddd46221f46d" />
-https://erkabrew.itch.io/erkabrew-tome-of-legends
 
 ## Mechanics Considerations
 
@@ -41,7 +40,7 @@ Likewise, to ensure everyone’s enjoyment, keep in mind not to use the 100% of 
 
 Even so, as they say, every table is a world of its own, so obviously do whatever you find most convenient to ensure your table’s enjoyment!
 
-<img width="1920" height="1080" alt="INTRODUCTION_ENG_01" src="https://github.com/user-attachments/assets/cfb32b29-a06a-46d2-b32a-83632b5cb410" />
+<a href="https://erkabrew.itch.io/erkabrew-tome-of-legends"><img width="1920" height="1080" alt="INTRODUCTION_ENG_01" src="https://github.com/user-attachments/assets/cfb32b29-a06a-46d2-b32a-83632b5cb410" /></a>
 
 ## Objectices for 2027
 For this new year, I have many plans for this cherished module. I aim to complete it before December—including all 160+ champions, their respective items, and a selection of adapted races—which I believe is entirely feasible. I will provide updates throughout the process and also document the design system I developed to build this module.
