@@ -1,14 +1,14 @@
-2026/12/30-14:38:09.179 cc8 Recovering log #2513
-2026/12/30-14:38:09.182 cc8 Delete type=0 #2513
-2026/12/30-14:38:09.182 cc8 Delete type=3 #2511
-2026/12/30-14:42:49.218 1d50 Level-0 table #2519: started
-2026/12/30-14:42:49.223 1d50 Level-0 table #2519: 174591 bytes OK
-2026/12/30-14:42:49.223 1d50 Delete type=0 #2517
-2026/12/30-14:42:49.225 1d50 Manual compaction at level-0 from '!actors!5SXJWPJM1adUz4Rb' @ 72057594037927935 : 1 .. '!folders!nDEjXpJEFZD7allG' @ 0 : 0; will stop at '!actors.items.effects!NfojjAqcbX0rypE5.t4Gpyn2K5Xus1lE6.flpBCg1pgZchf5Hz' @ 20705 : 1
-2026/12/30-14:42:49.225 1d50 Compacting 1@0 + 1@1 files
-2026/12/30-14:42:49.245 1d50 Generated table #2520@0: 860 keys, 1305029 bytes
-2026/12/30-14:42:49.245 1d50 Compacted 1@0 + 1@1 files => 1305029 bytes
-2026/12/30-14:42:49.246 1d50 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/30-14:42:49.246 1d50 Delete type=2 #2515
-2026/12/30-14:42:49.246 1d50 Delete type=2 #2519
-2026/12/30-14:42:49.246 1d50 Manual compaction at level-0 from '!actors.items.effects!NfojjAqcbX0rypE5.t4Gpyn2K5Xus1lE6.flpBCg1pgZchf5Hz' @ 20705 : 1 .. '!folders!nDEjXpJEFZD7allG' @ 0 : 0; will stop at (end)
+2027/01/01-12:12:34.691 4a64 Recovering log #2529
+2027/01/01-12:12:34.694 4a64 Delete type=0 #2529
+2027/01/01-12:12:34.694 4a64 Delete type=3 #2528
+2027/01/01-20:23:11.852 fa0 Level-0 table #2533: started
+2027/01/01-20:23:11.859 fa0 Level-0 table #2533: 217360 bytes OK
+2027/01/01-20:23:11.859 fa0 Delete type=0 #2531
+2027/01/01-20:23:11.866 fa0 Manual compaction at level-0 from '!actors!5SXJWPJM1adUz4Rb' @ 72057594037927935 : 1 .. '!folders!nDEjXpJEFZD7allG' @ 0 : 0; will stop at '!actors.items.effects!rdhCqlRC9x8fbptP.wusGT6hPrYWZMpxL.BHw91lQmVgdx39WZ' @ 20989 : 1
+2027/01/01-20:23:11.866 fa0 Compacting 1@0 + 1@1 files
+2027/01/01-20:23:11.894 fa0 Generated table #2534@0: 860 keys, 1306568 bytes
+2027/01/01-20:23:11.894 fa0 Compacted 1@0 + 1@1 files => 1306568 bytes
+2027/01/01-20:23:11.894 fa0 compacted to: files[ 0 1 0 0 0 0 0 ]
+2027/01/01-20:23:11.894 fa0 Delete type=2 #2527
+2027/01/01-20:23:11.894 fa0 Delete type=2 #2533
+2027/01/01-20:23:11.899 fa0 Manual compaction at level-0 from '!actors.items.effects!rdhCqlRC9x8fbptP.wusGT6hPrYWZMpxL.BHw91lQmVgdx39WZ' @ 20989 : 1 .. '!folders!nDEjXpJEFZD7allG' @ 0 : 0; will stop at (end)

@@ -1,7 +1,7 @@
-2026/12/30-14:38:09.243 e4c Recovering log #1458
-2026/12/30-14:38:09.247 e4c Delete type=0 #1458
-2026/12/30-14:38:09.247 e4c Delete type=3 #1456
-2026/12/30-14:42:49.247 1d50 Level-0 table #1463: started
-2026/12/30-14:42:49.247 1d50 Level-0 table #1463: 0 bytes OK
-2026/12/30-14:42:49.248 1d50 Delete type=0 #1461
-2026/12/30-14:42:49.249 1d50 Manual compaction at level-0 from '!folders!0FGhfdurvwuM53Ns' @ 72057594037927935 : 1 .. '!items.effects!yZrI22COlaRokUof.PDSEIel9J2ma6jKV' @ 0 : 0; will stop at (end)
+2027/01/01-12:12:34.786 4a60 Recovering log #1471
+2027/01/01-12:12:34.789 4a60 Delete type=0 #1471
+2027/01/01-12:12:34.789 4a60 Delete type=3 #1470
+2027/01/01-20:23:11.902 fa0 Level-0 table #1475: started
+2027/01/01-20:23:11.902 fa0 Level-0 table #1475: 0 bytes OK
+2027/01/01-20:23:11.903 fa0 Delete type=0 #1473
+2027/01/01-20:23:11.906 fa0 Manual compaction at level-0 from '!folders!0FGhfdurvwuM53Ns' @ 72057594037927935 : 1 .. '!items.effects!yZrI22COlaRokUof.PDSEIel9J2ma6jKV' @ 0 : 0; will stop at (end)
