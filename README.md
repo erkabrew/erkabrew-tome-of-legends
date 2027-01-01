@@ -42,5 +42,26 @@ Even so, as they say, every table is a world of its own, so obviously do whateve
 
 <a href="https://erkabrew.itch.io/erkabrew-tome-of-legends"><img width="1920" height="1080" alt="INTRODUCTION_ENG_01" src="https://github.com/user-attachments/assets/cfb32b29-a06a-46d2-b32a-83632b5cb410" /></a>
 
-## Objectices for 2027
+## Objectives for 2027
 For this new year, I have many plans for this cherished module. I aim to complete it before December—including all 160+ champions, their respective items, and a selection of adapted races—which I believe is entirely feasible. I will provide updates throughout the process and also document the design system I developed to build this module.
+
+## Objectives for 2027
+
+For this new year, I have many plans for this cherished module. I aim to complete it before December—including all 160+ champions, their respective items, and a selection of adapted races—which I believe is entirely feasible. I will provide updates throughout the process and also document the design system I developed to build this module.
+
+<details open>
+<summary><strong>January (v0.21.0)</strong></summary>
+
+- [ ] 30~ Legendary Items
+- [ ] 6 Champions (2/Week)
+- [ ] Voidlings race
+
+</details>
+
+<details>
+<summary><strong>February (v0.22.0)</strong></summary>
+
+- [ ] ...
+- [ ] ...
+
+</details>
